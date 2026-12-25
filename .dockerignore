@@ -1,0 +1,10 @@
+.git
+.env*
+**/.env*
+**/node_modules
+**/.pnpm-store
+**/dist
+**/keys
+**/tmp
+**/bin
+**/*.pem
