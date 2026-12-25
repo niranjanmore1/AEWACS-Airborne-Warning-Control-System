@@ -1,0 +1,14 @@
+# ©NiranjanMore | 2026
+# vite.dockerfile
+
+FROM node:25-alpine
+
+RUN npm install -g pnpm@10.29.1
+
+WORKDIR /app
+
+ENV NODE_ENV=development
+
+EXPOSE 5173
+
+CMD ["sh", "-c", "pnpm install && pnpm dev --host 0.0.0.0"]
